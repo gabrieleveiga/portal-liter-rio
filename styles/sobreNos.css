@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d1117;
+    color: #f0f0f0;
+  }
+
+.sobre {
+    background-color: #0d1117;
+    padding: 4rem 2rem;
+    color: #ffffff;
+    text-align: center;
+  }
+  
+  .container-sobre {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .icone-livro {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #8b6f4e;
+  }
+  
+  .sobre h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: #f0e6d2;
+  }
+  
+  .descricao-sobre {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    color: #ccc;
+    line-height: 1.6;
+  }
+  
+  .cards-sobre {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+  }
+  
+  .card-sobre {
+    background-color: #161b22;
+    border: 1px solid #2b3137;
+    border-radius: 12px;
+    padding: 2rem;
+    flex: 1 1 300px; /* Flex grow, shrink, basis */
+    max-width: 5500px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  }
+  
+  
+  .card-sobre h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+  }
+  
+  .card-sobre p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.5;
+  }
+
+  .equipe {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .equipe h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  
+  .card {
+    background-color: #1c2533;
+    padding: 30px 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+  }
+  
+  .card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  .card .cargo {
+    color: #aaa;
+    margin-bottom: 15px;
+    font-size: 14px;
+  }
+  
+  .card .descricao {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 20px;
+  }
+  
+  .social a {
+    color: #ccc;
+    margin: 0 5px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+  
+  .social a:hover {
+    color: #fff;
+  }

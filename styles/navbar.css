@@ -1,0 +1,264 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* === NAVBAR === */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #1d232c;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-container {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 1200px;
+            padding: 0.8rem 1.5rem;
+            position: relative;
+            gap: 1rem;
+        }
+
+        /* Logo */
+        .navbar-logo {
+            display: flex;
+            align-items: center;
+            gap: 0rem;
+            text-decoration: none;
+            margin-right: 1rem;
+        }
+
+     
+        .logo-icon img, 
+        .logo-text img {
+            height: 60px; 
+             width: auto;
+            object-fit: contain;
+            transition: all 0.3s ease;
+             display: block;
+             margin: 0;
+            padding: 0;
+            }
+
+      .logo-text img {
+           margin-top: 8px;
+}
+        /* Barra de pesquisa */
+        .search-container {
+            flex-grow: 1;
+            max-width: 500px;
+        }
+        
+        .search-bar {
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+            border: none;
+            width: 400px;
+            background-color: #363e49;
+            color: #ffffff;
+            font-size: 1.0rem;
+            box-shadow: inset 2px 2px 5px #1b1f24, inset -2px -2px 5px #272c34;
+            transition: all 0.3s ease;
+        }
+
+        .search-bar:focus {
+            outline: none;
+            background-color: #2a313d;
+            box-shadow: 0 0 8px #f1ede8;
+        }
+
+        /* Links de navegação */
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-left: auto;
+            margin-right: 1rem;
+        }
+
+        .nav-links a,
+        .nav-links button {
+            color: #e4e6eb;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 0.4rem 0.8rem;
+            border-radius: 8px;
+            transition: all 0.25s ease;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover,
+        .nav-links button:hover {
+            background-color: #8b6f4e;
+            color: #16221a;
+            box-shadow: 0 2px 10px rgba(139, 111, 78, 0.6);
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-toggle {
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #1f1f1f;
+            min-width: 180px;
+            border-radius: 5px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-menu a,
+        .dropdown-menu button {
+            display: block;
+            width: 100%;
+            padding: 0.6rem 1rem;
+            color: #ccc;
+            text-align: left;
+            border-radius: 0;
+        }
+
+        .dropdown-menu a:hover,
+        .dropdown-menu button:hover {
+            background-color: #838282;
+            color: #fff;
+        }
+
+        /* Botão Entrar */
+        .btn-entrar {
+        
+    background-color: #a98856;
+    border: 1px solid #a98856;
+    padding: 0.45rem 1.1rem;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 transparent;
+        transform: translateY(-2px);
+
+}
+
+.btn-entrar:hover {   
+     font-weight: bold;
+    background-color: #ffffff;
+    color: #161b22;
+    transform: translateY(-2px);
+}
+
+
+        /* Botão menu mobile */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* === RESPONSIVIDADE === */
+        @media (max-width: 992px) {
+            .search-bar {
+                width: 200px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-container {
+                flex-wrap: wrap;
+                padding: 0.8rem 1rem;
+            }
+
+            .menu-toggle {
+                display: block;
+                order: 1;
+            }
+
+            .navbar-logo {
+                order: 2;
+                margin: 0;
+                margin-right: auto;
+            }
+            
+            .search-container {
+                order: 3;
+                width: 100%;
+                margin: 0.8rem 0;
+            }
+
+            .search-bar {
+                order: 3;
+                width: 100%;
+                margin: 0.8rem 0;
+            }
+
+            .nav-links {
+                order: 4;
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                padding: 1rem 0;
+                gap: 0.5rem;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .dropdown-menu {
+                position: static;
+                opacity: 1;
+                visibility: visible;
+                transform: none;
+                box-shadow: none;
+                display: none;
+                padding: 0;
+                background-color: transparent;
+            }
+
+            .dropdown:hover .dropdown-menu {
+                transform: none;
+            }
+
+            .dropdown.active .dropdown-menu {
+                display: block;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo-icon img,
+            .logo-text img {
+                height: 22px;
+                max-width: 100%;
+                display: block;
+            }
+        }
